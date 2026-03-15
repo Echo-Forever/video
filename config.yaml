@@ -1,0 +1,15 @@
+jimeng:
+  access_key_id: "YOUR_ACCESS_KEY_ID"
+  secret_access_key: "YOUR_SECRET_ACCESS_KEY"
+  base_url: "https://visual.volcengineapi.com"
+
+# Claude兼容API配置 (用于分镜优化)
+claude:
+  api_key: "YOUR_CLAUDE_API_KEY"
+  base_url: "https://coding.dashscope.aliyuncs.com/apps/anthropic"
+  model: "glm-5"  # 智谱GLM模型
+
+storage:
+  upload_dir: "uploads"
+  results_dir: "results"
+  novels_dir: "novels"

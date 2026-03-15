@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Data & Uploads
+data/
+uploads/
+results/
+config.local.yaml
+
+# Local workflow notes
+.claude/
+findings.md
+progress.md
+task_plan.md
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Docker
+*.log
+
+# Cache
+.pytest_cache/
